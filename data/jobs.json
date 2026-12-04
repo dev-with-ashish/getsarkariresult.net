@@ -1585,7 +1585,10 @@
     "confidence": 0.95,
     "status": "active",
     "notificationType": "notification",
-    "lastUpdated": "2026-11-18T09:45:17.847560+00:00"
+    "lastUpdated": "2026-11-18T09:45:17.847560+00:00",
+    "mergedSources": [
+      "ssc.gov.in"
+    ]
   },
   {
     "id": "a99e3de4a461",
@@ -2557,7 +2560,7 @@
     "confidence": 0.95,
     "status": "active",
     "notificationType": "notification",
-    "lastUpdated": "2026-12-04T11:13:50.713810+00:00"
+    "lastUpdated": "2026-12-04T19:52:08.634506+00:00"
   },
   {
     "id": "4eb578363ba8",
@@ -2589,7 +2592,7 @@
     "confidence": 0.95,
     "status": "active",
     "notificationType": "notification",
-    "lastUpdated": "2026-12-04T11:13:50.713788+00:00"
+    "lastUpdated": "2026-12-04T19:52:08.634462+00:00"
   },
   {
     "id": "9c140fcdc6f2",
@@ -2621,7 +2624,7 @@
     "confidence": 0.95,
     "status": "active",
     "notificationType": "notification",
-    "lastUpdated": "2026-12-04T11:13:50.713798+00:00"
+    "lastUpdated": "2026-12-04T19:52:08.634469+00:00"
   },
   {
     "id": "ce3556de8263",
@@ -2653,7 +2656,39 @@
     "confidence": 0.95,
     "status": "active",
     "notificationType": "notification",
-    "lastUpdated": "2026-12-04T11:13:50.713776+00:00"
+    "lastUpdated": "2026-12-04T19:52:08.634454+00:00"
+  },
+  {
+    "id": "ca69b38dbce0",
+    "title": "Important Notice - Scheduling of CAG - SAS/RA/I/CPD-I, II and III Examination-2 of 2026",
+    "organization": "Staff Selection Commission (SSC)",
+    "organizationShort": "SSC",
+    "category": "central",
+    "subcategory": "ssc",
+    "examCode": "yafd7c3qloz8ixl",
+    "examYear": "2026",
+    "totalVacancies": null,
+    "qualifications": [],
+    "ageLimit": null,
+    "importantDates": {
+      "published": "2026-12-03"
+    },
+    "applicationFee": null,
+    "links": {
+      "officialWebsite": "https://ssc.gov.in",
+      "notifications": [
+        {
+          "title": "Important Notice - Scheduling of CAG - SAS/RA/I/CPD-I, II and III Examination-2 of 2026",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_03122026.pdf"
+        }
+      ]
+    },
+    "source": "ssc.gov.in",
+    "sourceType": "api",
+    "confidence": 0.95,
+    "status": "active",
+    "notificationType": "notification",
+    "lastUpdated": "2026-12-04T19:52:08.634443+00:00"
   },
   {
     "id": "24bf506f4b54",
@@ -4353,7 +4388,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2026-12-04T11:13:50.713889+00:00"
+    "lastUpdated": "2026-12-04T19:52:08.634552+00:00"
   },
   {
     "id": "e6b71e705c5c",
@@ -4379,7 +4414,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2026-12-04T11:13:50.713895+00:00"
+    "lastUpdated": "2026-12-04T19:52:08.634559+00:00"
   },
   {
     "id": "03030f934a8e",
@@ -4405,7 +4440,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2026-12-04T11:13:50.713900+00:00"
+    "lastUpdated": "2026-12-04T19:52:08.634565+00:00"
   },
   {
     "id": "37f89388c092",
@@ -4431,7 +4466,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2026-12-04T11:13:50.713905+00:00"
+    "lastUpdated": "2026-12-04T19:52:08.634570+00:00"
   },
   {
     "id": "d855c2ffa0da",
@@ -4457,7 +4492,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2026-12-04T11:13:50.713912+00:00"
+    "lastUpdated": "2026-12-04T19:52:08.634575+00:00"
   },
   {
     "id": "2218a164c4e5",
@@ -4483,7 +4518,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2026-12-04T11:13:50.713917+00:00",
+    "lastUpdated": "2026-12-04T19:52:08.634580+00:00",
     "mergedSources": [
       "ibps.in"
     ]
@@ -4512,7 +4547,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2026-12-04T11:13:50.713922+00:00",
+    "lastUpdated": "2026-12-04T19:52:08.634585+00:00",
     "mergedSources": [
       "ibps.in"
     ]
@@ -4541,7 +4576,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2026-12-04T11:13:50.713927+00:00"
+    "lastUpdated": "2026-12-04T19:52:08.634589+00:00"
   },
   {
     "id": "58efc87783bc",
@@ -4764,7 +4799,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2026-12-04T11:13:50.714018+00:00"
+    "lastUpdated": "2026-12-04T19:52:08.634688+00:00"
   },
   {
     "id": "153ccdfbe48b",
@@ -4790,7 +4825,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2026-12-04T11:13:50.714023+00:00"
+    "lastUpdated": "2026-12-04T19:52:08.634692+00:00"
   },
   {
     "id": "f61a1ee39d6b",
@@ -4816,7 +4851,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2026-12-04T11:13:50.714027+00:00"
+    "lastUpdated": "2026-12-04T19:52:08.634697+00:00"
   },
   {
     "id": "47c37e92c3b7",
@@ -4842,7 +4877,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2026-12-04T11:13:50.714043+00:00"
+    "lastUpdated": "2026-12-04T19:52:08.634712+00:00"
   },
   {
     "id": "a34e62f77a70",
@@ -4868,7 +4903,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2026-12-04T11:13:50.714048+00:00"
+    "lastUpdated": "2026-12-04T19:52:08.634717+00:00"
   },
   {
     "id": "0f413959992d",
@@ -5745,7 +5780,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2026-12-04T11:13:50.713963+00:00"
+    "lastUpdated": "2026-12-04T19:52:08.634628+00:00"
   },
   {
     "id": "83c4ddf69aa8",
@@ -6662,7 +6697,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2026-12-04T11:13:50.714006+00:00"
+    "lastUpdated": "2026-12-04T19:52:08.634674+00:00"
   },
   {
     "id": "15200d8ac31f",
@@ -6714,7 +6749,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2026-12-04T11:13:50.713981+00:00"
+    "lastUpdated": "2026-12-04T19:52:08.634646+00:00"
   },
   {
     "id": "5a65913298fd",
@@ -6740,7 +6775,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2026-12-04T11:13:50.713987+00:00"
+    "lastUpdated": "2026-12-04T19:52:08.634654+00:00"
   },
   {
     "id": "366eadbc0459",
@@ -6766,7 +6801,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2026-12-04T11:13:50.713939+00:00"
+    "lastUpdated": "2026-12-04T19:52:08.634602+00:00"
   },
   {
     "id": "cc361ccd5f01",
@@ -6792,7 +6827,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2026-12-04T11:13:50.713933+00:00"
+    "lastUpdated": "2026-12-04T19:52:08.634596+00:00"
   },
   {
     "id": "bf58000597ae",
@@ -6817,7 +6852,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-04T11:13:50.714070+00:00",
+    "lastUpdated": "2026-12-04T19:52:08.634736+00:00",
     "mergedSources": [
       "uppsc.up.nic.in"
     ]
@@ -6845,7 +6880,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-04T11:13:50.714079+00:00",
+    "lastUpdated": "2026-12-04T19:52:08.634744+00:00",
     "mergedSources": [
       "uppsc.up.nic.in"
     ]
@@ -6873,7 +6908,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-04T11:13:50.714098+00:00"
+    "lastUpdated": "2026-12-04T19:52:08.634764+00:00"
   },
   {
     "id": "ff38a4201f97",
@@ -6898,7 +6933,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-04T11:13:50.714119+00:00"
+    "lastUpdated": "2026-12-04T19:52:08.634787+00:00"
   },
   {
     "id": "388cee784e3d",
@@ -6923,7 +6958,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-04T11:13:50.714125+00:00"
+    "lastUpdated": "2026-12-04T19:52:08.634793+00:00"
   },
   {
     "id": "5db38500b73c",
@@ -6948,7 +6983,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-04T11:13:50.714130+00:00"
+    "lastUpdated": "2026-12-04T19:52:08.634800+00:00"
   },
   {
     "id": "2194cde42715",
@@ -6973,7 +7008,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-04T11:13:50.714136+00:00"
+    "lastUpdated": "2026-12-04T19:52:08.634806+00:00"
   },
   {
     "id": "d1d29cb06c12",
@@ -7369,7 +7404,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-04T11:13:50.714230+00:00",
+    "lastUpdated": "2026-12-04T19:52:08.634908+00:00",
     "mergedSources": [
       "uppsc.up.nic.in"
     ]
@@ -7397,7 +7432,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-04T11:13:50.714236+00:00"
+    "lastUpdated": "2026-12-04T19:52:08.634915+00:00"
   },
   {
     "id": "f5cd5fdc84f7",
@@ -7447,7 +7482,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-04T11:13:50.714241+00:00"
+    "lastUpdated": "2026-12-04T19:52:08.634921+00:00"
   },
   {
     "id": "4db44cb7d84a",
@@ -7759,7 +7794,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-04T11:13:50.714401+00:00"
+    "lastUpdated": "2026-12-04T19:52:08.635062+00:00"
   },
   {
     "id": "eaa941196bec",
@@ -8751,7 +8786,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-04T11:13:50.714174+00:00",
+    "lastUpdated": "2026-12-04T19:52:08.634848+00:00",
     "mergedSources": [
       "uppsc.up.nic.in"
     ]
@@ -9169,7 +9204,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-04T11:13:50.714218+00:00",
+    "lastUpdated": "2026-12-04T19:52:08.634894+00:00",
     "mergedSources": [
       "uppsc.up.nic.in"
     ]
@@ -9197,7 +9232,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-04T11:13:50.714317+00:00"
+    "lastUpdated": "2026-12-04T19:52:08.634975+00:00"
   },
   {
     "id": "35754c414854",
@@ -9765,7 +9800,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-04T11:13:50.714308+00:00"
+    "lastUpdated": "2026-12-04T19:52:08.634966+00:00"
   },
   {
     "id": "450710ddd012",
@@ -10258,7 +10293,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-04T11:13:50.714265+00:00"
+    "lastUpdated": "2026-12-04T19:52:08.634946+00:00"
   },
   {
     "id": "28a806feaf72",
@@ -10336,7 +10371,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-04T11:13:50.714257+00:00"
+    "lastUpdated": "2026-12-04T19:52:08.634938+00:00"
   },
   {
     "id": "9d5864a4fead",
@@ -10361,7 +10396,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-04T11:13:50.714155+00:00",
+    "lastUpdated": "2026-12-04T19:52:08.634827+00:00",
     "mergedSources": [
       "uppsc.up.nic.in"
     ]
@@ -10389,7 +10424,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-04T11:13:50.714356+00:00"
+    "lastUpdated": "2026-12-04T19:52:08.635015+00:00"
   },
   {
     "id": "cbe3f3959d97",
@@ -10414,7 +10449,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-04T11:13:50.714378+00:00"
+    "lastUpdated": "2026-12-04T19:52:08.635038+00:00"
   },
   {
     "id": "bea9bde45a01",
@@ -20511,7 +20546,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-04T11:13:50.714407+00:00"
+    "lastUpdated": "2026-12-04T19:52:08.635067+00:00"
   },
   {
     "id": "693f25904e2e",
