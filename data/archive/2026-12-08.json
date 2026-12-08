@@ -2560,7 +2560,7 @@
     "confidence": 0.95,
     "status": "active",
     "notificationType": "notification",
-    "lastUpdated": "2026-12-08T09:04:35.119485+00:00"
+    "lastUpdated": "2026-12-08T21:20:08.046072+00:00"
   },
   {
     "id": "4eb578363ba8",
@@ -2592,7 +2592,7 @@
     "confidence": 0.95,
     "status": "active",
     "notificationType": "notification",
-    "lastUpdated": "2026-12-08T09:04:35.119457+00:00"
+    "lastUpdated": "2026-12-08T21:20:08.046050+00:00"
   },
   {
     "id": "9c140fcdc6f2",
@@ -2624,7 +2624,7 @@
     "confidence": 0.95,
     "status": "active",
     "notificationType": "notification",
-    "lastUpdated": "2026-12-08T09:04:35.119467+00:00"
+    "lastUpdated": "2026-12-08T21:20:08.046058+00:00"
   },
   {
     "id": "ce3556de8263",
@@ -2656,7 +2656,7 @@
     "confidence": 0.95,
     "status": "active",
     "notificationType": "notification",
-    "lastUpdated": "2026-12-08T09:04:35.119447+00:00"
+    "lastUpdated": "2026-12-08T21:20:08.046042+00:00"
   },
   {
     "id": "ca69b38dbce0",
@@ -2688,7 +2688,7 @@
     "confidence": 0.95,
     "status": "active",
     "notificationType": "notification",
-    "lastUpdated": "2026-12-08T09:04:35.119434+00:00"
+    "lastUpdated": "2026-12-08T21:20:08.046031+00:00"
   },
   {
     "id": "24bf506f4b54",
@@ -4388,7 +4388,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2026-12-08T09:04:35.119531+00:00"
+    "lastUpdated": "2026-12-08T21:20:08.046110+00:00"
   },
   {
     "id": "e6b71e705c5c",
@@ -4414,7 +4414,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2026-12-08T09:04:35.119539+00:00"
+    "lastUpdated": "2026-12-08T21:20:08.046116+00:00"
   },
   {
     "id": "03030f934a8e",
@@ -4440,7 +4440,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2026-12-08T09:04:35.119546+00:00"
+    "lastUpdated": "2026-12-08T21:20:08.046122+00:00"
   },
   {
     "id": "37f89388c092",
@@ -4466,7 +4466,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2026-12-08T09:04:35.119554+00:00"
+    "lastUpdated": "2026-12-08T21:20:08.046127+00:00"
   },
   {
     "id": "d855c2ffa0da",
@@ -4492,7 +4492,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2026-12-08T09:04:35.119563+00:00"
+    "lastUpdated": "2026-12-08T21:20:08.046133+00:00"
   },
   {
     "id": "2218a164c4e5",
@@ -4518,7 +4518,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2026-12-08T09:04:35.119570+00:00",
+    "lastUpdated": "2026-12-08T21:20:08.046138+00:00",
     "mergedSources": [
       "ibps.in"
     ]
@@ -4547,7 +4547,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2026-12-08T09:04:35.119577+00:00",
+    "lastUpdated": "2026-12-08T21:20:08.046143+00:00",
     "mergedSources": [
       "ibps.in"
     ]
@@ -4576,7 +4576,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2026-12-08T09:04:35.119599+00:00"
+    "lastUpdated": "2026-12-08T21:20:08.046173+00:00"
   },
   {
     "id": "58efc87783bc",
@@ -4652,18 +4652,15 @@
     "importantDates": {},
     "applicationFee": null,
     "links": {
-      "notification": "https://www.ibps.in/wp-content/uploads/Detailed-Notification-CRP-SPL-XVI_Final_V1_30.06.2026.pdf",
-      "detailPage": "http://ibpsreg.ibps.in/crpspxvimy26/presta_oct26/login.php?appid=f8a5692529ba20a12e158903a42a917c",
+      "notification": null,
+      "detailPage": "http://ibpsreg.ibps.in/crpspxvimy26/rstfa_dece26/login.php?appid=1bd91b91e0149ce2829532bed6e2e499",
       "officialWebsite": "https://www.ibps.in"
     },
     "source": "ibps.in",
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2026-11-14T17:44:04.704135+00:00",
-    "mergedSources": [
-      "ibps.in"
-    ]
+    "lastUpdated": "2026-12-08T21:20:08.046148+00:00"
   },
   {
     "id": "763a25b57168",
@@ -4799,7 +4796,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2026-12-08T09:04:35.119706+00:00"
+    "lastUpdated": "2026-12-08T21:20:08.046270+00:00"
   },
   {
     "id": "153ccdfbe48b",
@@ -4825,7 +4822,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2026-12-08T09:04:35.119712+00:00"
+    "lastUpdated": "2026-12-08T21:20:08.046275+00:00"
   },
   {
     "id": "f61a1ee39d6b",
@@ -4851,7 +4848,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2026-12-08T09:04:35.119718+00:00"
+    "lastUpdated": "2026-12-08T21:20:08.046279+00:00"
   },
   {
     "id": "47c37e92c3b7",
@@ -4877,7 +4874,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2026-12-08T09:04:35.119737+00:00"
+    "lastUpdated": "2026-12-08T21:20:08.046296+00:00"
   },
   {
     "id": "a34e62f77a70",
@@ -4903,7 +4900,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2026-12-08T09:04:35.119743+00:00"
+    "lastUpdated": "2026-12-08T21:20:08.046301+00:00"
   },
   {
     "id": "0f413959992d",
@@ -6697,7 +6694,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2026-12-08T09:04:35.119691+00:00"
+    "lastUpdated": "2026-12-08T21:20:08.046258+00:00"
   },
   {
     "id": "15200d8ac31f",
@@ -6749,7 +6746,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2026-12-08T09:04:35.119657+00:00"
+    "lastUpdated": "2026-12-08T21:20:08.046229+00:00"
   },
   {
     "id": "5a65913298fd",
@@ -6775,7 +6772,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2026-12-08T09:04:35.119665+00:00"
+    "lastUpdated": "2026-12-08T21:20:08.046236+00:00"
   },
   {
     "id": "366eadbc0459",
@@ -6801,7 +6798,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2026-12-08T09:04:35.119616+00:00"
+    "lastUpdated": "2026-12-08T21:20:08.046186+00:00"
   },
   {
     "id": "cc361ccd5f01",
@@ -6827,7 +6824,85 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2026-12-08T09:04:35.119608+00:00"
+    "lastUpdated": "2026-12-08T21:20:08.046180+00:00"
+  },
+  {
+    "id": "2582931bf48d",
+    "title": "IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026",
+    "organization": "Institute of Banking Personnel Selection (IBPS)",
+    "organizationShort": "IBPS",
+    "category": "central",
+    "subcategory": "banking",
+    "notificationType": "recruitment",
+    "totalVacancies": null,
+    "qualifications": [
+      "Graduate"
+    ],
+    "ageLimit": null,
+    "importantDates": {},
+    "applicationFee": null,
+    "links": {
+      "notification": null,
+      "detailPage": "https://ibpsreg.ibps.in/ippbcsenov26/",
+      "officialWebsite": "https://www.ibps.in"
+    },
+    "source": "ibps.in",
+    "sourceType": "html",
+    "confidence": 0.8,
+    "status": "active",
+    "lastUpdated": "2026-12-08T21:20:08.046198+00:00"
+  },
+  {
+    "id": "dfc822de89a6",
+    "title": "DPA Recruitment of AEE and ATM Registration From 05-Dec-2026",
+    "organization": "Institute of Banking Personnel Selection (IBPS)",
+    "organizationShort": "IBPS",
+    "category": "central",
+    "subcategory": "banking",
+    "notificationType": "recruitment",
+    "totalVacancies": null,
+    "qualifications": [
+      "Graduate"
+    ],
+    "ageLimit": null,
+    "importantDates": {},
+    "applicationFee": null,
+    "links": {
+      "notification": null,
+      "detailPage": "https://ibpsreg.ibps.in/dpaaaesep26/",
+      "officialWebsite": "https://www.ibps.in"
+    },
+    "source": "ibps.in",
+    "sourceType": "html",
+    "confidence": 0.8,
+    "status": "active",
+    "lastUpdated": "2026-12-08T21:20:08.046204+00:00"
+  },
+  {
+    "id": "512119a46808",
+    "title": "RBI Recruitment for the Post of Officers Registration From 04-Dec-2026",
+    "organization": "Institute of Banking Personnel Selection (IBPS)",
+    "organizationShort": "IBPS",
+    "category": "central",
+    "subcategory": "banking",
+    "notificationType": "recruitment",
+    "totalVacancies": null,
+    "qualifications": [
+      "Graduate"
+    ],
+    "ageLimit": null,
+    "importantDates": {},
+    "applicationFee": null,
+    "links": {
+      "notification": null,
+      "detailPage": "https://ibpsreg.ibps.in/rbiocsgaug26/",
+      "officialWebsite": "https://www.ibps.in"
+    },
+    "source": "ibps.in",
+    "sourceType": "html",
+    "confidence": 0.8,
+    "status": "active",
+    "lastUpdated": "2026-12-08T21:20:08.046210+00:00"
   },
   {
     "id": "bf58000597ae",
@@ -6852,7 +6927,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-08T09:04:35.119765+00:00",
+    "lastUpdated": "2026-12-08T21:20:08.046320+00:00",
     "mergedSources": [
       "uppsc.up.nic.in"
     ]
@@ -6880,7 +6955,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-08T09:04:35.119776+00:00",
+    "lastUpdated": "2026-12-08T21:20:08.046329+00:00",
     "mergedSources": [
       "uppsc.up.nic.in"
     ]
@@ -6908,7 +6983,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-08T09:04:35.119802+00:00"
+    "lastUpdated": "2026-12-08T21:20:08.046348+00:00"
   },
   {
     "id": "ff38a4201f97",
@@ -6933,7 +7008,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-08T09:04:35.119831+00:00"
+    "lastUpdated": "2026-12-08T21:20:08.046374+00:00"
   },
   {
     "id": "388cee784e3d",
@@ -6958,7 +7033,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-08T09:04:35.119839+00:00"
+    "lastUpdated": "2026-12-08T21:20:08.046380+00:00"
   },
   {
     "id": "5db38500b73c",
@@ -6983,7 +7058,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-08T09:04:35.119846+00:00"
+    "lastUpdated": "2026-12-08T21:20:08.046386+00:00"
   },
   {
     "id": "2194cde42715",
@@ -7008,7 +7083,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-08T09:04:35.119854+00:00"
+    "lastUpdated": "2026-12-08T21:20:08.046391+00:00"
   },
   {
     "id": "d1d29cb06c12",
@@ -7404,7 +7479,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-08T09:04:35.119951+00:00",
+    "lastUpdated": "2026-12-08T21:20:08.046480+00:00",
     "mergedSources": [
       "uppsc.up.nic.in"
     ]
@@ -7432,7 +7507,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-08T09:04:35.119960+00:00"
+    "lastUpdated": "2026-12-08T21:20:08.046486+00:00"
   },
   {
     "id": "f5cd5fdc84f7",
@@ -7482,7 +7557,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-08T09:04:35.119967+00:00"
+    "lastUpdated": "2026-12-08T21:20:08.046491+00:00"
   },
   {
     "id": "4db44cb7d84a",
@@ -7794,7 +7869,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-08T09:04:35.120120+00:00"
+    "lastUpdated": "2026-12-08T21:20:08.046623+00:00"
   },
   {
     "id": "eaa941196bec",
@@ -8786,7 +8861,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-08T09:04:35.119890+00:00",
+    "lastUpdated": "2026-12-08T21:20:08.046432+00:00",
     "mergedSources": [
       "uppsc.up.nic.in"
     ]
@@ -9204,7 +9279,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-08T09:04:35.119933+00:00",
+    "lastUpdated": "2026-12-08T21:20:08.046466+00:00",
     "mergedSources": [
       "uppsc.up.nic.in"
     ]
@@ -9232,7 +9307,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-08T09:04:35.120026+00:00"
+    "lastUpdated": "2026-12-08T21:20:08.046538+00:00"
   },
   {
     "id": "35754c414854",
@@ -9800,7 +9875,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-08T09:04:35.120015+00:00"
+    "lastUpdated": "2026-12-08T21:20:08.046529+00:00"
   },
   {
     "id": "450710ddd012",
@@ -10293,7 +10368,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-08T09:04:35.119989+00:00"
+    "lastUpdated": "2026-12-08T21:20:08.046508+00:00"
   },
   {
     "id": "28a806feaf72",
@@ -10371,7 +10446,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-08T09:04:35.119977+00:00"
+    "lastUpdated": "2026-12-08T21:20:08.046500+00:00"
   },
   {
     "id": "9d5864a4fead",
@@ -10396,7 +10471,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-08T09:04:35.119872+00:00",
+    "lastUpdated": "2026-12-08T21:20:08.046419+00:00",
     "mergedSources": [
       "uppsc.up.nic.in"
     ]
@@ -10424,7 +10499,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-08T09:04:35.120078+00:00"
+    "lastUpdated": "2026-12-08T21:20:08.046577+00:00"
   },
   {
     "id": "cbe3f3959d97",
@@ -10450,6 +10525,31 @@
     "confidence": 0.75,
     "status": "active",
     "lastUpdated": "2026-12-06T18:41:37.618929+00:00"
+  },
+  {
+    "id": "07bd256b74d2",
+    "title": "17 Dec 2026 NOTICE REGARDING DISTRICT INFORMATION SLIP / ADMIT CARD FOR ADVT. NO:D-2/E-1/2024,ASSISTANT ARCHITECT (PUBLIC WORKS DEPARTMENT)(SCREENING) EXAM- 2024",
+    "organization": "Uttar Pradesh Public Service Commission",
+    "organizationShort": "UPPSC",
+    "category": "state",
+    "subcategory": "uppsc",
+    "state": "Uttar Pradesh",
+    "notificationType": "admit_card",
+    "totalVacancies": null,
+    "qualifications": [],
+    "ageLimit": null,
+    "importantDates": {},
+    "applicationFee": null,
+    "links": {
+      "notification": null,
+      "detailPage": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+Rk8wikTKYNC3",
+      "officialWebsite": "https://uppsc.up.nic.in"
+    },
+    "source": "uppsc.up.nic.in",
+    "sourceType": "html",
+    "confidence": 0.75,
+    "status": "active",
+    "lastUpdated": "2026-12-08T21:20:08.046600+00:00"
   },
   {
     "id": "bea9bde45a01",
@@ -20546,7 +20646,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2026-12-08T09:04:35.120127+00:00"
+    "lastUpdated": "2026-12-08T21:20:08.046629+00:00"
   },
   {
     "id": "693f25904e2e",
