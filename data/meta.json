@@ -1,5 +1,5 @@
 {
-  "lastScrapeAt": "2026-12-23T00:23:52.093046+00:00",
+  "lastScrapeAt": "2026-12-23T05:04:05.240533+00:00",
   "lastScrapeDate": "2026-12-23",
   "totalJobs": 883,
   "activeJobs": 883,
@@ -8,43 +8,43 @@
     "ssc": {
       "status": "success",
       "items": 0,
-      "elapsed": 282.5,
+      "elapsed": 279.5,
       "error": null
     },
     "upsc": {
       "status": "success",
       "items": 0,
-      "elapsed": 6.8,
+      "elapsed": 6.1,
       "error": null
     },
     "ibps": {
       "status": "success",
       "items": 27,
-      "elapsed": 2.1,
+      "elapsed": 4.8,
       "error": null
     },
     "state_psc": {
       "status": "success",
       "items": 27,
-      "elapsed": 149.0,
+      "elapsed": 147.7,
       "error": null
     },
     "railway": {
       "status": "success",
       "items": 1,
-      "elapsed": 811.5,
+      "elapsed": 791.8,
       "error": null
     },
     "defence": {
       "status": "success",
       "items": 0,
-      "elapsed": 70.9,
+      "elapsed": 69.5,
       "error": null
     },
     "employment_news": {
       "status": "success",
       "items": 0,
-      "elapsed": 1.5,
+      "elapsed": 1.2,
       "error": null
     }
   },
