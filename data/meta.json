@@ -1,61 +1,61 @@
 {
-  "lastScrapeAt": "2026-12-31T01:09:55.477136+00:00",
+  "lastScrapeAt": "2026-12-31T07:59:29.866799+00:00",
   "lastScrapeDate": "2026-12-31",
-  "totalJobs": 889,
-  "activeJobs": 889,
+  "totalJobs": 890,
+  "activeJobs": 890,
   "expiredJobs": 0,
   "sources": {
     "ssc": {
       "status": "success",
       "items": 0,
-      "elapsed": 281.1,
+      "elapsed": 282.3,
       "error": null
     },
     "upsc": {
       "status": "success",
       "items": 0,
-      "elapsed": 5.9,
+      "elapsed": 6.9,
       "error": null
     },
     "ibps": {
       "status": "success",
-      "items": 32,
-      "elapsed": 1.7,
+      "items": 36,
+      "elapsed": 2.0,
       "error": null
     },
     "state_psc": {
       "status": "success",
       "items": 26,
-      "elapsed": 149.2,
+      "elapsed": 153.0,
       "error": null
     },
     "railway": {
       "status": "success",
       "items": 1,
-      "elapsed": 821.8,
+      "elapsed": 815.3,
       "error": null
     },
     "defence": {
       "status": "success",
       "items": 0,
-      "elapsed": 101.7,
+      "elapsed": 102.7,
       "error": null
     },
     "employment_news": {
       "status": "success",
       "items": 0,
-      "elapsed": 1.2,
+      "elapsed": 1.3,
       "error": null
     }
   },
   "categories": {
-    "central": 656,
+    "central": 657,
     "state": 233
   },
   "notificationTypes": {
     "notification": 304,
     "result": 106,
-    "recruitment": 404,
+    "recruitment": 405,
     "corrigendum": 12,
     "answer_key": 7,
     "admit_card": 54,
@@ -64,7 +64,7 @@
   "organizations": {
     "SSC": 82,
     "UPSC": 59,
-    "IBPS": 102,
+    "IBPS": 103,
     "UPPSC": 147,
     "MPPSC": 86,
     "RRB": 391,
