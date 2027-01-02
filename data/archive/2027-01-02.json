@@ -4427,7 +4427,7 @@
     "importantDates": {},
     "applicationFee": null,
     "links": {
-      "notification": "https://www.ibps.in/wp-content/uploads/IBPS-Notification-Fraud-Websites-27April26.pdf",
+      "notification": null,
       "detailPage": "https://www.ibps.in/index.php/policies-rules-guidelines/",
       "officialWebsite": "https://www.ibps.in"
     },
@@ -4435,7 +4435,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2027-01-02T07:42:02.515479+00:00"
+    "lastUpdated": "2027-01-02T15:18:20.328134+00:00"
   },
   {
     "id": "e6b71e705c5c",
@@ -4461,7 +4461,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2027-01-02T07:42:02.515505+00:00"
+    "lastUpdated": "2027-01-02T15:18:20.328167+00:00"
   },
   {
     "id": "03030f934a8e",
@@ -4487,7 +4487,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2027-01-02T07:42:02.515512+00:00"
+    "lastUpdated": "2027-01-02T15:18:20.328177+00:00"
   },
   {
     "id": "37f89388c092",
@@ -4513,7 +4513,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2027-01-02T07:42:02.515517+00:00"
+    "lastUpdated": "2027-01-02T15:18:20.328184+00:00"
   },
   {
     "id": "d855c2ffa0da",
@@ -4539,7 +4539,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2027-01-02T07:42:02.515523+00:00"
+    "lastUpdated": "2027-01-02T15:18:20.328192+00:00"
   },
   {
     "id": "2218a164c4e5",
@@ -4565,7 +4565,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2027-01-02T07:42:02.515528+00:00",
+    "lastUpdated": "2027-01-02T15:18:20.328199+00:00",
     "mergedSources": [
       "ibps.in"
     ]
@@ -4594,7 +4594,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2027-01-02T07:42:02.515532+00:00",
+    "lastUpdated": "2027-01-02T15:18:20.328205+00:00",
     "mergedSources": [
       "ibps.in"
     ]
@@ -4849,7 +4849,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2027-01-02T07:42:02.515648+00:00"
+    "lastUpdated": "2027-01-02T15:18:20.328395+00:00"
   },
   {
     "id": "153ccdfbe48b",
@@ -4875,7 +4875,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2027-01-02T07:42:02.515652+00:00"
+    "lastUpdated": "2027-01-02T15:18:20.328400+00:00"
   },
   {
     "id": "f61a1ee39d6b",
@@ -4901,7 +4901,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2027-01-02T07:42:02.515656+00:00"
+    "lastUpdated": "2027-01-02T15:18:20.328406+00:00"
   },
   {
     "id": "47c37e92c3b7",
@@ -4927,7 +4927,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2027-01-02T07:42:02.515668+00:00"
+    "lastUpdated": "2027-01-02T15:18:20.328424+00:00"
   },
   {
     "id": "a34e62f77a70",
@@ -4953,7 +4953,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2027-01-02T07:42:02.515672+00:00"
+    "lastUpdated": "2027-01-02T15:18:20.328430+00:00"
   },
   {
     "id": "0f413959992d",
@@ -6938,7 +6938,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2027-01-02T07:42:02.515644+00:00"
+    "lastUpdated": "2027-01-02T15:18:20.328389+00:00"
   },
   {
     "id": "512119a46808",
@@ -7100,7 +7100,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2027-01-02T07:42:02.515618+00:00"
+    "lastUpdated": "2027-01-02T15:18:20.328349+00:00"
   },
   {
     "id": "1247f7b87a5c",
@@ -7126,7 +7126,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2027-01-02T07:42:02.515624+00:00"
+    "lastUpdated": "2027-01-02T15:18:20.328356+00:00"
   },
   {
     "id": "407477a50527",
@@ -7178,7 +7178,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2027-01-02T07:42:02.515607+00:00"
+    "lastUpdated": "2027-01-02T15:18:20.328306+00:00"
   },
   {
     "id": "30c473c270f1",
@@ -7204,7 +7204,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2027-01-02T07:42:02.515582+00:00",
+    "lastUpdated": "2027-01-02T15:18:20.328271+00:00",
     "mergedSources": [
       "ibps.in"
     ]
@@ -7233,7 +7233,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2027-01-02T07:42:02.515543+00:00"
+    "lastUpdated": "2027-01-02T15:18:20.328219+00:00"
   },
   {
     "id": "9eee48d2a3b9",
@@ -7259,7 +7259,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2027-01-02T07:42:02.515550+00:00"
+    "lastUpdated": "2027-01-02T15:18:20.328229+00:00"
   },
   {
     "id": "54ca68ba4af9",
@@ -7285,7 +7285,7 @@
     "sourceType": "html",
     "confidence": 0.8,
     "status": "active",
-    "lastUpdated": "2027-01-02T07:42:02.515560+00:00"
+    "lastUpdated": "2027-01-02T15:18:20.328241+00:00"
   },
   {
     "id": "bf58000597ae",
@@ -7310,7 +7310,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2027-01-02T07:42:02.515688+00:00",
+    "lastUpdated": "2027-01-02T15:18:20.328453+00:00",
     "mergedSources": [
       "uppsc.up.nic.in"
     ]
@@ -7338,7 +7338,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2027-01-02T07:42:02.515695+00:00",
+    "lastUpdated": "2027-01-02T15:18:20.328462+00:00",
     "mergedSources": [
       "uppsc.up.nic.in"
     ]
@@ -7366,7 +7366,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2027-01-02T07:42:02.515712+00:00"
+    "lastUpdated": "2027-01-02T15:18:20.328484+00:00"
   },
   {
     "id": "ff38a4201f97",
@@ -7391,7 +7391,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2027-01-02T07:42:02.515762+00:00"
+    "lastUpdated": "2027-01-02T15:18:20.328508+00:00"
   },
   {
     "id": "388cee784e3d",
@@ -7416,7 +7416,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2027-01-02T07:42:02.515767+00:00"
+    "lastUpdated": "2027-01-02T15:18:20.328514+00:00"
   },
   {
     "id": "5db38500b73c",
@@ -7441,7 +7441,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2027-01-02T07:42:02.515773+00:00"
+    "lastUpdated": "2027-01-02T15:18:20.328521+00:00"
   },
   {
     "id": "2194cde42715",
@@ -7466,7 +7466,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2027-01-02T07:42:02.515778+00:00"
+    "lastUpdated": "2027-01-02T15:18:20.328528+00:00"
   },
   {
     "id": "d1d29cb06c12",
@@ -8252,7 +8252,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2027-01-02T07:42:02.515857+00:00"
+    "lastUpdated": "2027-01-02T15:18:20.328645+00:00"
   },
   {
     "id": "eaa941196bec",
@@ -10829,7 +10829,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2027-01-02T07:42:02.515810+00:00"
+    "lastUpdated": "2027-01-02T15:18:20.328574+00:00"
   },
   {
     "id": "9d5864a4fead",
@@ -11094,7 +11094,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2027-01-02T07:42:02.515797+00:00"
+    "lastUpdated": "2027-01-02T15:18:20.328555+00:00"
   },
   {
     "id": "af28f4a2f0de",
@@ -11119,7 +11119,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2027-01-02T07:42:02.515849+00:00"
+    "lastUpdated": "2027-01-02T15:18:20.328633+00:00"
   },
   {
     "id": "bea9bde45a01",
@@ -21216,7 +21216,7 @@
     "sourceType": "html",
     "confidence": 0.75,
     "status": "active",
-    "lastUpdated": "2027-01-02T07:42:02.515862+00:00"
+    "lastUpdated": "2027-01-02T15:18:20.328653+00:00"
   },
   {
     "id": "693f25904e2e",
